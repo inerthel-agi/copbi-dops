@@ -3,7 +3,7 @@
   "description": "Call of Power BI: Data Ops (copbi-dops) - procedural tactical FPS as a Power BI custom visual",
   "version": "1.0.0",
   "private": true,
-  "license": "PolyForm-Noncommercial-1.0.0",
+  "license": "SEE LICENSE IN ../LICENSE.md",
   "scripts": {
     "start": "pbiviz start",
     "package": "node tools/release.mjs",

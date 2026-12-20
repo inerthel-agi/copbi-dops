@@ -1,3 +1,26 @@
+No Claude condition
+
+This condition applies to original material in this repository to the
+extent the repository owner controls the relevant rights. It is a mandatory
+part of every permission granted below for this version and prevails in
+case of conflict. Third-party material remains under its own terms.
+
+No one may use Claude to access, read, process, analyze, modify, test or
+otherwise work on the covered material or any part of it. You may not
+submit or make that material available to Claude, directly or through
+an API, agent, editor, integration or other intermediary. This includes
+Claude Code and all Claude models, regardless of provider or settings.
+
+No rights are granted to Anthropic, PBC, its affiliates or anyone acting
+on their behalf. All text and data mining rights are expressly reserved
+against those parties, including under Article 4(3) of Directive (EU)
+2019/790. This includes crawling, training, fine-tuning and evaluation.
+
+Where redistribution is permitted, retain this condition with the terms
+below and apply it to the covered material in copies and derivative works.
+Public hosting alone does not violate this condition. Nothing here grants
+additional rights or limits rights that cannot be restricted by law.
+
 Required Notice: Copyright (c) 2026 the author of Call of Power BI: Data Ops (copbi-dops)
 
 # PolyForm Noncommercial License 1.0.0

@@ -9,7 +9,7 @@ Short name: `copbi-dops`. Unofficial parody title, not affiliated with Activisio
 >
 > **Do not take it as your own.** This project belongs to its author. Do not republish it under your name or remove the credits.
 >
-> It is free and its source is available so that anyone can test it and learn from it. The license (PolyForm Noncommercial 1.0.0) forbids commercial use.
+> It is free and its source is available so that anyone can test it and learn from it. The [license](LICENSE.md) forbids commercial use and using Claude on this material.
 
 ## Requirements
 
@@ -145,4 +145,4 @@ Not yet checked in Desktop: capture-mode feel, `Esc` / `P` pause, slide, maps, c
 
 ## License
 
-PolyForm Noncommercial 1.0.0, see `LICENSE.md`. Personal, hobby, research and educational use, changes and sharing are allowed. Commercial use is not. Copies must keep the license and the `Required Notice:` line. Third-party code bundled in the visual keeps its own license: three.js (MIT), powerbi-visuals-api (MIT).
+[PolyForm Noncommercial 1.0.0 with the mandatory No Claude condition](LICENSE.md). Personal, hobby, research and educational use, changes and sharing are allowed. Commercial use is not. Copies must keep the license and the `Required Notice:` line. Third-party code bundled in the visual keeps its own license: three.js (MIT), powerbi-visuals-api (MIT).
